@@ -1,0 +1,10 @@
+streamlit
+pandas
+openpyxl
+sqlalchemy
+psycopg2-binary
+python-docx
+pdfplumber
+PyMuPDF
+openai
+python-dotenvs
